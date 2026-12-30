@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "skibidi",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["DashMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
